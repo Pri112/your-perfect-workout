@@ -1,0 +1,4 @@
+project_id = "lxkndyarujnzudrvxysj"
+
+[functions.generate-workout]
+verify_jwt = true
