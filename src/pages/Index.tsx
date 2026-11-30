@@ -99,7 +99,7 @@ export default function Dashboard() {
                   transition={{ duration: 2, repeat: Infinity }}
                   className="hidden md:flex items-center justify-center w-20 h-20 rounded-2xl gradient-primary"
                 >
-                  <Dumbbell className="w-10 h-10 text-white" />
+                  <Dumbbell className="w-10 h-10 text-primary-foreground" />
                 </motion.div>
               </div>
 
@@ -150,7 +150,7 @@ export default function Dashboard() {
               <GlassCard className="group cursor-pointer hover:border-primary/50 transition-all">
                 <div className="flex items-center gap-4">
                   <div className="flex items-center justify-center w-12 h-12 rounded-xl gradient-primary">
-                    <Zap className="w-6 h-6 text-white" />
+                    <Zap className="w-6 h-6 text-primary-foreground" />
                   </div>
                   <div className="flex-1">
                     <h3 className="font-semibold text-foreground group-hover:text-primary transition-colors">
@@ -169,7 +169,7 @@ export default function Dashboard() {
               <GlassCard className="group cursor-pointer hover:border-accent/50 transition-all">
                 <div className="flex items-center gap-4">
                   <div className="flex items-center justify-center w-12 h-12 rounded-xl gradient-energy">
-                    <Trophy className="w-6 h-6 text-white" />
+                    <Trophy className="w-6 h-6 text-primary-foreground" />
                   </div>
                   <div className="flex-1">
                     <h3 className="font-semibold text-foreground group-hover:text-accent transition-colors">

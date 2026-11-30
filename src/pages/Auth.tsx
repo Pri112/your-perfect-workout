@@ -78,7 +78,7 @@ export default function Auth() {
         } else {
           toast({
             title: 'Account Created!',
-            description: 'Welcome to FitFlow! Let\'s set up your profile.',
+            description: 'Welcome to MyPerfectWorkout! Let\'s set up your profile.',
           });
           navigate('/');
         }
@@ -129,9 +129,9 @@ export default function Auth() {
             transition={{ type: 'spring', duration: 0.5 }}
             className="inline-flex items-center justify-center w-16 h-16 rounded-2xl gradient-primary mb-4"
           >
-            <Dumbbell className="w-8 h-8 text-white" />
+            <Dumbbell className="w-8 h-8 text-primary-foreground" />
           </motion.div>
-          <h1 className="text-3xl font-bold text-white">FitFlow</h1>
+          <h1 className="text-3xl font-bold text-white">MyPerfectWorkout</h1>
           <p className="text-white/60 mt-2">Your AI-powered workout companion</p>
         </div>
 
@@ -148,7 +148,7 @@ export default function Auth() {
               onClick={() => setIsLogin(true)}
               className={`flex-1 py-2.5 px-4 rounded-lg text-sm font-medium transition-all ${
                 isLogin
-                  ? 'gradient-primary text-white shadow-lg'
+                  ? 'gradient-primary text-primary-foreground shadow-lg'
                   : 'text-muted-foreground hover:text-foreground'
               }`}
             >
@@ -158,7 +158,7 @@ export default function Auth() {
               onClick={() => setIsLogin(false)}
               className={`flex-1 py-2.5 px-4 rounded-lg text-sm font-medium transition-all ${
                 !isLogin
-                  ? 'gradient-primary text-white shadow-lg'
+                  ? 'gradient-primary text-primary-foreground shadow-lg'
                   : 'text-muted-foreground hover:text-foreground'
               }`}
             >

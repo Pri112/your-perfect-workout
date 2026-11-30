@@ -176,7 +176,7 @@ export default function WorkoutGenerator() {
                   animate={{ scale: 1 }}
                   className="inline-flex items-center justify-center w-16 h-16 rounded-2xl gradient-primary mb-4"
                 >
-                  <Sparkles className="w-8 h-8 text-white" />
+                  <Sparkles className="w-8 h-8 text-primary-foreground" />
                 </motion.div>
                 <h1 className="text-2xl font-bold text-foreground">Daily Check-in</h1>
                 <p className="text-muted-foreground mt-2">
@@ -218,7 +218,7 @@ export default function WorkoutGenerator() {
                         onClick={() => setAvailableTime(time)}
                         className={`px-4 py-2 rounded-xl text-sm font-medium transition-all ${
                           availableTime === time
-                            ? 'gradient-primary text-white shadow-lg'
+                            ? 'gradient-primary text-primary-foreground shadow-lg'
                             : 'bg-secondary text-secondary-foreground hover:bg-secondary/80'
                         }`}
                       >
@@ -306,7 +306,7 @@ export default function WorkoutGenerator() {
                 transition={{ duration: 2, repeat: Infinity, ease: 'linear' }}
                 className="w-20 h-20 rounded-2xl gradient-primary flex items-center justify-center mb-6"
               >
-                <Sparkles className="w-10 h-10 text-white" />
+                <Sparkles className="w-10 h-10 text-primary-foreground" />
               </motion.div>
               <h2 className="text-2xl font-bold text-foreground mb-2">
                 Creating Your Workout...

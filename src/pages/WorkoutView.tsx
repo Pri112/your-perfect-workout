@@ -219,7 +219,7 @@ export default function WorkoutView() {
               onClick={() => { setCurrentSection('warmup'); setCurrentExerciseIndex(0); }}
               className={`flex-1 py-2 px-4 rounded-xl text-sm font-medium transition-all ${
                 currentSection === 'warmup'
-                  ? 'gradient-cool text-white'
+                  ? 'gradient-cool text-primary-foreground'
                   : 'bg-secondary text-secondary-foreground'
               }`}
             >
@@ -230,7 +230,7 @@ export default function WorkoutView() {
             onClick={() => { setCurrentSection('main'); setCurrentExerciseIndex(0); }}
             className={`flex-1 py-2 px-4 rounded-xl text-sm font-medium transition-all ${
               currentSection === 'main'
-                ? 'gradient-primary text-white'
+                ? 'gradient-primary text-primary-foreground'
                 : 'bg-secondary text-secondary-foreground'
             }`}
           >
@@ -241,7 +241,7 @@ export default function WorkoutView() {
               onClick={() => { setCurrentSection('cooldown'); setCurrentExerciseIndex(0); }}
               className={`flex-1 py-2 px-4 rounded-xl text-sm font-medium transition-all ${
                 currentSection === 'cooldown'
-                  ? 'gradient-energy text-white'
+                  ? 'gradient-energy text-primary-foreground'
                   : 'bg-secondary text-secondary-foreground'
               }`}
             >
@@ -307,7 +307,7 @@ export default function WorkoutView() {
                   animate={{ scale: 1 }}
                   className="w-20 h-20 rounded-full gradient-primary flex items-center justify-center mx-auto mb-4"
                 >
-                  <Trophy className="w-10 h-10 text-white" />
+                  <Trophy className="w-10 h-10 text-primary-foreground" />
                 </motion.div>
                 <h2 className="text-2xl font-bold text-foreground mb-2">Workout Complete!</h2>
                 <p className="text-muted-foreground mb-6">

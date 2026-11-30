@@ -35,9 +35,9 @@ export function Header() {
               whileHover={{ rotate: 15 }}
               className="flex h-10 w-10 items-center justify-center rounded-xl gradient-primary"
             >
-              <Dumbbell className="h-6 w-6 text-white" />
+              <Dumbbell className="h-6 w-6 text-primary-foreground" />
             </motion.div>
-            <span className="text-xl font-bold text-gradient-primary">FitFlow</span>
+            <span className="text-xl font-bold text-gradient-primary">MyPerfectWorkout</span>
           </Link>
 
           {/* Desktop Navigation */}
@@ -101,7 +101,7 @@ export function Header() {
             </div>
           ) : (
             <Link to="/auth">
-              <Button variant="default" className="gradient-primary text-white">
+              <Button variant="default" className="gradient-primary text-primary-foreground">
                 Get Started
               </Button>
             </Link>
