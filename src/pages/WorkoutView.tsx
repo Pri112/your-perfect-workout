@@ -22,6 +22,7 @@ import { StatusBadge } from '@/components/ui/StatusBadge';
 import { Textarea } from '@/components/ui/textarea';
 import { useToast } from '@/hooks/use-toast';
 import { Progress } from '@/components/ui/progress';
+import { AdBreak } from '@/components/ads/AdBreak';
 
 export default function WorkoutView() {
   const { id } = useParams<{ id: string }>();
@@ -39,7 +40,9 @@ export default function WorkoutView() {
   const [restTime, setRestTime] = useState(0);
   const [notes, setNotes] = useState('');
   const [showComplete, setShowComplete] = useState(false);
-  const [startTime] = useState(Date.now());
+  const [startTime, setStartTime] = useState(Date.now());
+  const [preAdDone, setPreAdDone] = useState(false);
+  const [showEndAd, setShowEndAd] = useState(false);
 
   useEffect(() => {
     if (!authLoading && !user) {
@@ -79,6 +82,18 @@ export default function WorkoutView() {
     }
     return () => clearInterval(interval);
   }, [isResting, restTime, toast]);
+
+  if (workout && !workout.completed && !preAdDone) {
+    return (
+      <Layout>
+        <AdBreak
+          title="Your workout starts right after this"
+          continueLabel="Start workout"
+          onDone={() => { setPreAdDone(true); setStartTime(Date.now()); }}
+        />
+      </Layout>
+    );
+  }
 
   if (!workout) {
     return (
@@ -269,6 +284,14 @@ export default function WorkoutView() {
           )}
         </AnimatePresence>
 
+        {showEndAd && (
+          <AdBreak
+            title="Watch to log your streak"
+            continueLabel="Log my streak"
+            onDone={() => { setShowEndAd(false); handleCompleteWorkout(); }}
+          />
+        )}
+
         {/* Complete Modal */}
         <AnimatePresence>
           {showComplete && (
@@ -303,7 +326,7 @@ export default function WorkoutView() {
                 <GradientButton
                   size="lg"
                   className="w-full"
-                  onClick={handleCompleteWorkout}
+                  onClick={() => setShowEndAd(true)}
                 >
                   Save & Finish
                   <Check className="w-5 h-5" />
