@@ -328,7 +328,7 @@ export default function WorkoutView() {
                   className="w-full"
                   onClick={() => setShowEndAd(true)}
                 >
-                  Save & Finish
+                  Finish Workout
                   <Check className="w-5 h-5" />
                 </GradientButton>
               </GlassCard>
